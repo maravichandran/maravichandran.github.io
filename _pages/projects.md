@@ -3,7 +3,7 @@ layout: page
 title: Projects
 permalink: /projects/
 description: Projects I've done for various things, including coursework,, internships, and research.
-nav: true
+nav: false
 nav_order: 2
 # display_categories: [work, fun]
 horizontal: false
